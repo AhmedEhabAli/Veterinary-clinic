@@ -1,0 +1,209 @@
+<!Doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sing up</title>
+    <link href="Css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="Css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="Css/style.css" rel="stylesheet" type="text/css">
+    <style>
+        body {
+            background-image: url(./Img/wallpaperflare.com_wallpaper\ \(9\).jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .site-footer {
+            margin-top: 79vh;
+        }
+
+        @media (max-width:767px) {
+            body {
+                background-color: #818a91;
+                background-image: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Start Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-transparent">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"> <span class="subhead"></span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html" data-i18n="home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html" data-i18n="about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html" data-i18n="services">services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html" data-i18n="shop">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="complaints.html" data-i18n="complaints">Complaints</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="information.html" data-i18n="information">Information</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" data-i18n="login" aria-expanded="false">
+                                Login
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" data-i18n="login" href="index.html#AC">Login</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" data-i18n="logout" href="Logout.html">Logout</a></li>
+                            </ul>
+                        <li class="nav-item">
+                            <select id="en" class="nav-link">
+                                <option value="en" data-i18n="english">English</option>
+                                <option value="ar" data-i18n="arabic">Arabic</option>
+                            </select>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="logo"></div>
+        </nav>
+    </header>
+    <!-- End Navbar -->
+    <main>
+        <div class="login">
+            <div class="container">
+                <div class="box">
+                    <h2 class="Si">Sign uP</h2>
+
+                    <form method="post" action="Sign up.php">
+                        <div class="text-center text-success" style="font-family: ui-monospace;font-size: 20px;">
+                            <?php include('errors.php');?>
+                        </div>
+                        <label data-i18n="name">Name</label>
+                        <input autocomplete="of" type="text" id="name" name="name" required>
+                        <label data-i18n="email"> Email</label>
+                        <input autocomplete="of" type="Email" id="Email" name="email" required>
+                        <label data-i18n="mobile"> Mobile</label>
+                        <input autocomplete="of" type="mobile" id="mobile" name="mobile" required
+                            pattern="^(\+(?=2))?2?01(?![3-4])[0-5]{1}[0-9]{8}$">
+                        <label data-i18n="password"> Password</label>
+                        <input autocomplete="of" type="password" id="password" name="password_1" minlength="8"
+                            maxlength="15" required>
+                        <label data-i18n="confirmpassword">Confirm password</label>
+                        <input type="password" id="confirm_password" name="password_2" required minlength="8"
+                            maxlength="15">
+
+                        <button data-i18n="sign" name="Sign_up" class="Pol" type="submit">Sign up</button>
+
+                        <script>
+                            var password = document.getElementById("password")
+                                , confirm_password = document.getElementById("confirm_password");
+                            function validatePassword() {
+                                if (password.value != confirm_password.value) {
+                                    confirm_password.setCustomValidity("Passwords Don't Match");
+                                } else {
+                                    confirm_password.setCustomValidity('');
+                                }
+                            }
+                            password.onchange = validatePassword;
+                            confirm_password.onkeyup = validatePassword;
+                        </script>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Start footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 col-md-6">
+                    <h6 data-i18n="about">About</h6>
+                    <p data-i18n="aboutW">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem illo iste ratione
+                        voluptatibus maiores officia, veniam iure vero nisi! Ratione distinctio natus quas minima nulla
+                        perspiciatis tempora at quod facilis! Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Eius quam sapiente sit repellendus, facere veritatis nulla repudiandae fuga adipisci cum quo
+                        quas?</p>
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+                    <h6 data-i18n="branches">Categories</h6>
+                    <ul class="footer-links">
+                        <li><a data-i18n="cairo" href="#">Cairo</a></li>
+                        <li><a data-i18n="giza" href="#">Giza</a></li>
+                        <li><a data-i18n="alex" href="#">Alexandria</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+                    <h6 data-i18n="quicklinks">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a data-i18n="home" href="index.html">Home</a></li>
+                        <li><a data-i18n="about" href="about.html">About</a></li>
+                        <li><a data-i18n="services" href="services.html">Service</a></li>
+                        <li><a data-i18n="shop" href="shop.html">Shop</a></li>
+                        <li><a data-i18n="account" href="index.html#AC">Account</a></li>
+                        <li><a data-i18n="complaints" href="complaints.html">Complaints</a></li>
+                        <li><a data-i18n="information" href="information.html">Information</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-sm-6 ">
+                    <p class="copyright-text">
+                        <i class="fas fa-phone"></i>
+                        <a data-i18n="callus"> Call Us</a>
+                        <span class="call-us">: 01551407297 <br>: 01126378034 </span>
+
+
+                    </p>
+                </div>
+
+                <div class="col-md-4 col-sm-6 ">
+                    <br>
+                    <br>
+                    <ul class="social-icons">
+                        <li><a class="facebook" href="#" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                        <li><a class="twitter" href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                        <li><a class="instagram" href="#" target="_blank"><i class="fab fa-instagram"></a></i>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End footer -->
+
+
+
+
+    <script src="Js/jquery-3.6.0.js"></script>
+    <script src="Js/bootstrap.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

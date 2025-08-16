@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Home</title>
+  <link href="Css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+  <link href="Css/all.min.css" rel="stylesheet" type="text/css" />
+  <link href="Css/style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <!-- Start Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-transparent">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <span class="subhead"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#" lang="en" data-i18n="home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html" data-i18n="about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html" data-i18n="services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html" data-i18n="shop">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="complaints.html" data-i18n="complaints">Suggestions and complaints</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="information.html" data-i18n="information">Information</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false" data-i18n="login">Login</a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li>
+                  <a class="dropdown-item" data-i18n="logout" href="Logout.html">Logout</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" data-i18n="login" href="index.html#AC">Login</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <select id="en" class="nav-link">
+                <option value="en" data-i18n="english">English</option>
+                <option value="ar" data-i18n="arabic">Arabic</option>
+              </select>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div id="logo"></div>
+    </nav>
+  </header>
+  <!-- End Navbar -->
+
+  <div class="pphotos">
+    <img src="Img/carousel-lifestyle1.jpg" alt="Veterinary clinic lifestyle banner with animals" />
+    <div id="photo-text">
+      <h1 data-i18n="website">A website about a veterinary clinic.</h1>
+      <h2 data-i18n="hwebsite">The clinic provides internal services and external services</h2>
+      <p data-i18n="pwebsite">
+        There are also products for animals such as accessories, meals, sand,
+        and treatment medicines.
+      </p>
+    </div>
+  </div>
+
+  <div class="bt">
+    <div class="bt-photo">
+      <img id="AC" src="./Img/wallpaperflare.com_wallpaper (9).jpg" alt="Veterinary-themed background with pets" />
+    </div>
+    <div class="container">
+      <div class="text">
+        <img class="user" src="./Img/user.png" height="95" width="95" alt="User icon for login form" />
+        <form method="post" action="index.php">
+          <div class="error text-danger text-center"></div>
+          <label for="name" data-i18n="name">Name</label>
+          <input autocomplete="off" type="text" id="name" name="name" required />
+          <label for="password" data-i18n="password">Password</label>
+          <input type="password" id="password" name="password" required />
+          <button data-i18n="bulogin" class="Pol" type="submit" name="login">Login</button>
+          <span data-i18n="Df">Don't forget?</span>
+          <a data-i18n="sign" href="Sign up.html">Sign up</a>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12 col-md-6">
+          <h6 data-i18n="about">About</h6>
+          <p data-i18n="aboutW">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem illo
+            iste ratione voluptatibus maiores officia, veniam iure vero nisi!
+            Ratione distinctio natus quas minima nulla perspiciatis tempora at
+            quod facilis! Lorem ipsum dolor sit amet consectetur adipisicing
+            elit. Eius quam sapiente sit repellendus, facere veritatis nulla
+            repudiandae fuga adipisci cum quo quas?
+          </p>
+        </div>
+
+        <div class="col-xs-6 col-md-3">
+          <h6 data-i18n="branches">Branches</h6>
+          <ul class="footer-links">
+            <li><a data-i18n="cairo" href="#">Cairo</a></li>
+            <li><a data-i18n="giza" href="#">Giza</a></li>
+            <li><a data-i18n="alex" href="#">Alex</a></li>
+          </ul>
+        </div>
+
+        <div class="col-xs-6 col-md-3">
+          <h6 data-i18n="quicklinks">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a data-i18n="home" href="#">Home</a></li>
+            <li><a data-i18n="about" href="about.html">About</a></li>
+            <li><a data-i18n="services" href="services.html">Service</a></li>
+            <li><a data-i18n="shop" href="shop.html">Shop</a></li>
+            <li><a data-i18n="account" href="#AC">Account</a></li>
+            <li>
+              <a data-i18n="complaints" href="complaints.html">Suggestions and<br />complaints</a>
+            </li>
+            <li>
+              <a data-i18n="information" href="information.html">Information</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <hr />
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 col-sm-6">
+          <p class="copyright-text">
+            <i class="fas fa-phone"></i>
+            <b data-i18n="callus">Call Us</b>
+            <span class="call-us">: 01551407297 <br />: 01126378034</span>
+          </p>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+          <br /><br />
+          <ul class="social-icons">
+            <li>
+              <a class="facebook" href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+            </li>
+            <li>
+              <a class="twitter" href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+            </li>
+            <li>
+              <a class="instagram" href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+
+  <script src="Js/jquery-3.6.0.js"></script>
+  <script src="Js/bootstrap.min.js"></script>
+  <script src="Js/script.js"></script>
+</body>
+
+</html>

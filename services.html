@@ -1,0 +1,262 @@
+<!Doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Services</title>
+    <link href="Css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="Css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="Css/style.css" rel="stylesheet" type="text/css">
+    <style>
+        body {
+            background-image: url("./Img/doctor-sanders.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            cursor: url("./img/paw.png"), auto;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Start Navbar -->
+    <header>
+        <div id="NAV-EN-AR">
+            <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-transparent">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"> <span class="subhead"></span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                            <li class="nav-item ">
+                                <a class="nav-link" aria-current="page" href="index.html" data-i18n="home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html" data-i18n="about">About</a>
+                            </li>
+                            <li class="nav-item active">
+                                <a class="nav-link" href="#" data-i18n="services">services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="shop.html" data-i18n="shop">Shop</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="complaints.html" data-i18n="complaints">Complaints</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="information.html" data-i18n="information">Information</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown" data-i18n="login" aria-expanded="false">Login
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <?php if (isset($_SESSION['username'])): ?>
+                                    <li><a class="dropdown-item" data-i18n="logout" name="logout"
+                                            href="Logout.php">Logout</a></li>
+                                    <?php else: ?>
+                                    <li><a class="dropdown-item" data-i18n="login" href="index.php#AC">login</a></li>
+                                    <?php endif; ?>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <select id="en" class="nav-link">
+                                    <option value="en" data-i18n="english">EN</option>
+                                    <option value="ar" data-i18n="arabic">AR</option>
+                                </select>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="logo"></div>
+            </nav>
+        </div>
+    </header>
+    <!-- End Navbar -->
+    <!-- Start Services -->
+    <div id="services">
+        <div class="container">
+            <h2 data-i18n="services">Services</h2>
+            <div class="row">
+                <article class="col-lg-6 col-xl-4 ">
+                    <img class="icon" src="./Img/ehab.png" alt="Icon">
+                    <h3 data-i18n="pets">Pets</h3>
+                    <p data-i18n="Ppets"> We provide specialized care for birds, turtles and other animals.</p>
+                </article>
+
+                <article class="col-lg-6 col-xl-4">
+                    <img class="icon" src="./Img/icon-grooming.svg" alt="Icon">
+                    <h3 data-i18n="skin">Skin Diseases</h3>
+                    <p data-i18n="Pskin">Our therapeutic grooming treatments help battle fleas, allergic dermatitis, and
+                        other challenging skin conditions.</p>
+                </article>
+
+                <article class="col-lg-6 col-xl-4">
+                    <img class="icon" src="./Img/icon-health.svg" alt="Icon">
+                    <h3 data-i18n="health">General Health</h3>
+                    <p data-i18n="Phealth">Wellness and senior exams, ultrasound, x-ray, and dental cleanings are just a
+                        few of our general health services.</p>
+                </article>
+
+                <article class="col-lg-6 col-xl-4">
+                    <img class="icon" src="./Img/icon-nutrition.svg" alt="Icon">
+                    <h3 data-i18n="nutrition">Nutrition</h3>
+                    <p data-i18n="Pnutrition">Let our nutrition experts review your pet's diet and prescribe a custom
+                        nutrition plan for optimum health and disease prevention.</p>
+                </article>
+
+                <article class="col-lg-6 col-xl-4">
+                    <img class="icon" src="./Img/icon-pestcontrol.svg" alt="Icon">
+                    <h3 data-i18n="control">Pest Control</h3>
+                    <p data-i18n="Pcontrol">We offer the latest advances in safe and effective prevention and treatment
+                        of fleas, ticks, worms, heart worm, and other parasites.</p>
+                </article>
+                <article class="col-lg-6 col-xl-4">
+                    <img class="icon" src="./Img/icon-vaccinations.svg" alt="Icon">
+                    <h3 data-i18n="vaccinations">Vaccinations</h3>
+                    <p data-i18n="Pvaccinations">Our veterinarians are experienced in modern vaccination protocols that
+                        prevent many of the deadliest diseases in pets.</p>
+                </article>
+
+            </div>
+        </div>
+    </div>
+    <!-- End Services -->
+    <!-- Start Drop List  -->
+    <main class="container">
+
+        <div class="color">
+            <i class="fas fa-paw"></i>
+            <i class="fas fa-paw"></i>
+            <i class="fas fa-paw"></i>
+            <i class="fas fa-paw"></i>
+
+            <div class="cat"> <img src="Img/cat.png" alt="Cat Image"></div>
+
+            <div class="select-drop">
+
+                <form method="post" action="services.php">
+                    <div class="Err"></div>
+                    <p data-i18n="selectpet">Select pet</p>
+                    <select name="animal" class="select">
+                        <option disabled selected data-i18n="examplecat">Example Cat</option>
+                        <option value="dog" data-i18n="dog">Dog</option>
+                        <option value="cat" data-i18n="cat">Cat</option>
+                        <option value="turtle" data-i18n="turtle">Turtle</option>
+                    </select>
+            </div>
+
+            <div class="select-drop">
+                <p data-i18n="looking">I Am Looking For</p>
+                <select name="detection_type" class="select">
+                    <option disabled selected data-i18n="examplevacc">Example Vaccination</option>
+                    <option value="Nutrition" data-i18n="nutrition">Nutrition</option>
+                    <option value="Vaccinations" data-i18n="vaccinations">Vaccinations</option>
+                    <option value="Skin Diseases" data-i18n="skin">Skin Diseases</option>
+                    <option value="General Health" data-i18n="health">General Health</option>
+                    <option value="Pest Control" data-i18n="control">Pest Control</option>
+                </select>
+            </div>
+
+            <div class="select-drop">
+                <p data-i18n="loca">Location</p>
+                <select name="Location" class="select">
+                    <option disabled selected data-i18n="examplcairo">Example Cairo City</option>
+                    <option value="cairo" data-i18n="cairo">Cairo</option>
+                    <option value="giza" data-i18n="giza">Giza</option>
+                    <option value="alexandria" data-i18n="alex">Alexandria</option>
+                </select>
+            </div>
+
+            <div class="select-drop SD">
+                <p data-i18n="workdays">Workdays</p>
+                <select name="workdays" class="select">
+                    <option disabled selected data-i18n="fr">Friday</option>
+                    <option value="Saturday" data-i18n="sa">Saturday</option>
+                    <option value="Sunday" data-i18n="su">Sunday</option>
+                    <option value="Monday" data-i18n="mo">Monday</option>
+                    <option value="Tuesday" data-i18n="tu">Tuesday</option>
+                    <option value="Wednesday" data-i18n="we">Wednesday</option>
+                    <option value="Thursday" data-i18n="th">Thursday</option>
+                </select>
+            </div>
+
+            <button name="InClinic" class="button" type="submit" data-i18n="inclinic">In Clinic</button>
+            <button name="InHome" class="button1" type="submit" data-i18n="inhome">In Home </button>
+
+            </form>
+        </div>
+
+    </main>
+    <!-- End Drop Down List  -->
+    <!-- Start Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 col-md-6">
+                    <h6 data-i18n="about">About</h6>
+                    <p data-i18n="aboutW">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem illo iste ratione
+                        voluptatibus maiores officia, veniam iure vero nisi! Ratione distinctio natus quas minima nulla
+                        perspiciatis tempora at quod facilis! Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Eius quam sapiente sit repellendus, facere veritatis nulla repudiandae fuga adipisci cum quo
+                        quas?</p>
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+                    <h6 data-i18n="branches">Branches</h6>
+                    <ul class="footer-links">
+                        <li><a data-i18n="cairo" href="#">Cairo</a></li>
+                        <li><a data-i18n="giza" href="#">Giza</a></li>
+                        <li><a data-i18n="alex" href="#">Alexandria</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+                    <h6 data-i18n="quicklinks">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a data-i18n="home" href="index.php">Home</a></li>
+                        <li><a data-i18n="about" href="about.php">About</a></li>
+                        <li><a data-i18n="services" href="#">Service</a></li>
+                        <li><a data-i18n="shop" href="shop.php">Shop</a></li>
+                        <li><a data-i18n="account" href="index.php#AC">Account</a></li>
+                        <li><a data-i18n="complaints" href="complaints.php">Complaints</a></li>
+                        <li><a data-i18n="information" href="information.php">Information</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-sm-6 ">
+                    <p class="copyright-text">
+                        <i class="fas fa-phone"></i>
+                        <a data-i18n="callus"> Call Us</a>
+                        <span class="call-us">: 01551407297 <br>: 01126378034 </span>
+                    </p>
+                </div>
+
+                <div class="col-md-4 col-sm-6 ">
+                    <br>
+                    <br>
+                    <ul class="social-icons">
+                        <li><a class="facebook" href="#" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                        <li><a class="twitter" href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                        <li><a class="instagram" href="#" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <script src="Js/jquery-3.6.0.js"></script>
+    <script src="Js/bootstrap.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

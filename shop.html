@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"
+        integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA=="
+        crossorigin="anonymous" />
+    <link href="Css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="Css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="Css/style.css" rel="stylesheet" type="text/css">
+    <link type="text/css" href="js-andCss-shop/main.css" rel="stylesheet" />
+    <title>Shop</title>
+</head>
+
+<body>
+
+    <!--Navbar-->
+    <div id="NAV-EN-AR">
+        <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-transparent">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"> <span class="subhead"></span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item ">
+                            <a class="nav-link" aria-current="page" href="index.html" data-i18n="home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html" data-i18n="about">About</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link" href="services.html" data-i18n="services">services</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="shop.html" data-i18n="shop">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="complaints.html" data-i18n="complaints">Complaints</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="information.html" data-i18n="information">Information</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" data-i18n="login" aria-expanded="false">
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" data-i18n="logout" name="logout"
+                                        href="Logout.html">Logout</a></li>
+                                <li><a class="dropdown-item" data-i18n="login" href="index.html#AC">login</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <select id="en" class="nav-link">
+                                <option value="en" data-i18n="english">English</option>
+                                <option value="ar" data-i18n="arabic">Arabic</option>
+                            </select>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <div class="nav-link" href="#">
+                                <div class="navbar-top">
+                                    <button id="menuButton" style="display: none;"></button>
+                                    <!--Shopping cart-->
+                                    <div class="shopping-cart">
+                                        <div class="sum-prices">
+                                            <i class="fas fa-shopping-cart shoppingCartButton"></i>
+                                            <!--The total prices of products in the shopping cart -->
+                                            <h6 id="sum-prices"></h6>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="producstOnCart hide">
+                                    <div class="overlay"></div>
+                                    <div class="top">
+                                        <button id="closeButton">
+                                            <i class="fas fa-times-circle"></i>
+                                        </button>
+                                        <h3>Cart</h3>
+                                    </div>
+                                    <ul id="buyItems">
+                                        <h4 class="empty">Your shopping cart is empty</h4>
+                                    </ul>
+                                    <a href="cart-visia.html" class="btn checkout hidden">Check out</a>
+                                </div>
+
+
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="logo"></div>
+        </nav>
+    </div>
+
+    <main>
+        <section class="main-section">
+            <div class="product-container">
+                <!-- <h3>popular laptops</h3> -->
+                <div class="products">
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-1.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="1" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+
+
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="antibacterialointment">Antibacterial ointment</h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 30</span> <span class="priceValue"
+                                        data-i18n="oprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-2.jpg" style="height: 248px; width: 200px;"
+                                    alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="2" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="catl">Cat Litter</h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 495</span> <span class="priceValue"
+                                        data-i18n="lprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-3.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="3" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="catbed">Plush cat bed</h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 300</span> <span class="priceValue"
+                                        data-i18n="cprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-4.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="foodbowl">food bowl</h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 100</span> <span class="priceValue"
+                                        data-i18n="fprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/444.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="comb">Comb</h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 50</span> <span data-i18n="coprice"> </span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/445.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="clippers">Sharp </h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 80</span> <span data-i18n="cliprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/446.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="ball">Ball</h4>
+
+                                <h6 class="price">
+                                    <span class="priceValue"> 25</span> <span data-i18n="bprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/447.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart" data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="spray">spray</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 60 </span> <span data-i18n="sprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Start Footer  -->
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 col-md-6">
+                    <h6 data-i18n="about">About</h6>
+                    <p data-i18n="aboutW">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem illo iste ratione voluptatibus
+                        maiores officia, veniam iure vero nisi! Ratione
+                        distinctio natus quas minima nulla perspiciatis tempora at quod facilis! Lorem ipsum dolor sit
+                        amet consectetur adipisicing elit. Eius quam sapiente sit
+                        repellendus, facere veritatis nulla repudiandae fuga adipisci cum quo quas?
+                    </p>
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+                    <h6 data-i18n="branches">Categories</h6>
+                    <ul class="footer-links">
+                        <li><a data-i18n="cairo" href="#">Cairo</a></li>
+                        <li><a data-i18n="giza" href="#">Giza</a></li>
+                        <li><a data-i18n="alex" href="#">Alexandria</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+                    <h6 data-i18n="quicklinks">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a data-i18n="home" href="index.html">Home</a></li>
+                        <li><a data-i18n="about" href="about.html">About</a></li>
+                        <li><a data-i18n="services" href="services.html">Service</a></li>
+                        <li><a data-i18n="shop" href="#">Shop</a></li>
+                        <li><a data-i18n="account" href="index.html#AC">Account</a></li>
+                        <li><a data-i18n="complaints" href="complaints.html">Complaints</a></li>
+                        <li><a data-i18n="information" href="information.html">Information</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-sm-6 ">
+                    <p class="copyright-text">
+                        <i class="fas fa-phone"></i>
+                        <a data-i18n="callus"> Call Us</a>
+                        <span class="call-us">: 01551407297 <br>: 01126378034 </span>
+
+
+                    </p>
+                </div>
+
+                <div class="col-md-4 col-sm-6 ">
+                    <br>
+                    <br>
+                    <ul class="social-icons">
+                        <li><a class="facebook" href="#" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                        <li><a class="twitter" href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                        <li><a class="instagram" href="#" target="_blank"><i class="fab fa-instagram"></a></i>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <script src="Js/jquery-3.6.0.js"></script>
+    <script src="Js/bootstrap.min.js"></script>
+    <script src="Js/script.js"></script>
+    <script src="js-andCss-shop/script-shop.js"></script>
+    <script src="js-andCss-shop/shopping-cart.js"></script>
+</body>
+
+</html>
